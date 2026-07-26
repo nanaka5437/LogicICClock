@@ -1,0 +1,12 @@
+# KiCad per-user and recovery files
+*.kicad_prl
+*.kicad_prl-bak
+~*.lck
+_autosave-*.kicad_*
+
+# Local backups, analysis output, and helper metadata
+local/
+analysis/
+
+# JLCPCB application database; fabrication deliverables remain tracked
+manufacturing/jlcpcb/project.db
